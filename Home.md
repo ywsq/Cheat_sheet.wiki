@@ -1,24 +1,24 @@
-------- Infos répertoire -------- 
+# ------- Infos répertoire -------- 
 
-ls
+ls : affichage des noms
 
-ls-l
+ls-l : affichage en détails
 
-pwd
+pwd : affiche chemin absolu
 
-------- Se déplacer -------
+#------- Se déplacer -------
 
 cd
 
 cd file
 
-cd ..
+cd .. : revenir dans le dossier parent
 
-./file.sh
+./file.sh : exécute un fichier dans le répertoire courant
 
-../dossier
+../dossier : aller dans le dossier parent et ensuite dans 'dossier'
 
-------- Créer/Supprimer -------
+#------- Créer/Supprimer -------
 
 mkdir
 
@@ -26,26 +26,26 @@ touch
 
 rm
 
-cp file.txt file_copy.txt
+cp file.txt file_copy.txt : copie un fichier
 
-mv file1 file2
+mv file1 file2 : change le nom du file1 en file2 ou déplace le file1 dans le file2 (si le file2 est pré-existant)
 
-------- Manipuler un fichier -------
+#------- Manipuler un fichier -------
 
-more fileName
+more fileName : affiche le contenu
 
-less fileName
+less fileName : affiche page par page
 
-head fileName
+head fileName : affiche les 10 premières lignes
 
-tail fileName
+tail fileName : affiche les 10 dernières lignes
 
--------- Réseau -------
+#-------- Réseau -------
 
-ping
+ping : vérifie la connexion réseau en envoyant des paquets
 
-ifconfig
+ifconfig : informations des interfaces réseau
 
-------- Infos ordinateur -------
+### # ------- Infos système -------
 
-whoami
+whoami : affiche l'utilisateur actuel
