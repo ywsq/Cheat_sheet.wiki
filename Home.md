@@ -1,4 +1,4 @@
-# ------- Infos répertoire -------- 
+## ------- Infos répertoire -------- 
 
 ls : affichage des noms
 
@@ -6,7 +6,7 @@ ls-l : affichage en détails
 
 pwd : affiche chemin absolu
 
-#------- Se déplacer -------
+## ------- Se déplacer -------
 
 cd
 
@@ -18,7 +18,7 @@ cd .. : revenir dans le dossier parent
 
 ../dossier : aller dans le dossier parent et ensuite dans 'dossier'
 
-#------- Créer/Supprimer -------
+## ------- Créer/Supprimer -------
 
 mkdir
 
@@ -30,7 +30,7 @@ cp file.txt file_copy.txt : copie un fichier
 
 mv file1 file2 : change le nom du file1 en file2 ou déplace le file1 dans le file2 (si le file2 est pré-existant)
 
-#------- Manipuler un fichier -------
+## ------- Manipuler un fichier -------
 
 more fileName : affiche le contenu
 
@@ -40,12 +40,12 @@ head fileName : affiche les 10 premières lignes
 
 tail fileName : affiche les 10 dernières lignes
 
-#-------- Réseau -------
+## -------- Réseau -------
 
 ping : vérifie la connexion réseau en envoyant des paquets
 
 ifconfig : informations des interfaces réseau
 
-### # ------- Infos système -------
+## ------- Infos système -------
 
 whoami : affiche l'utilisateur actuel
