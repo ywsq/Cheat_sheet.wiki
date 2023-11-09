@@ -2,12 +2,12 @@
 ### Client : 
 Géraldine Durant
 ### Métier : 
-Développeuse Web fullstack freelance. Elle travaille sur des sites pour de petites entreprises.
+Développeuse Web fullstack freelance. Elle travaille sur le déploiement et la maintenance des sites web pour de petites entreprises.
 ### particularité : 
 Elle travaille avec les framework React, View, Angular en Javascript et Django en Python.
         
 # BESOIN
-Centraliser la surveillance de sites pour économiser du temps. 
+Mme Durant souhaite optimiser sa productivité en centralisant la surveillance et la gestion des sites web pour économiser du temps. elle a des difficultés à gérer et déployer tout ses sites web au vu de leur quantité importante.
 
 # VALEUR AJOUTEE
 L'outil permettra à Géraldine de se concentrer davantage sur le développement, élargissant ainsi sa base de clients potentiels.
