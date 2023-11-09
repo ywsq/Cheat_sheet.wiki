@@ -50,16 +50,16 @@ Le projet sera géré de manière agile.
 Dashboard de surveillance qui embarque l'essentiel : une liste des sites surveillés, un indicateur d'état du site ON/OFF, des notifications d'alerte en cas de bug sur un site web.
 
 # PLANNING (2 mois)
-### SPRINT 1 : 
+### Sprint 1 : 
 * Définition des bases du projet et conception du MVP.
 * Démo au client.
-### SPRINT 2 : 
+### Sprint 2 : 
 * Conception du dashboard et implémentation des sites web.
 * Retour client.
-### SPRINT 3 : 
+### Sprint 3 : 
 * Implémentation des fonctionnalités en ligne de commande et de notifications.
 * Retour Client.
-### SPRINT 4 : 
+### Sprint 4 : 
 Finalisation et correction des derniers retours client.
 
 # BUDGET
