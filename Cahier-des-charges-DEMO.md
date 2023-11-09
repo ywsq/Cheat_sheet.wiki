@@ -41,7 +41,7 @@ Un mode "Ne pas déranger" en dehors des heures de travail qui désactive les no
 ### Langage de développement : 
 Python
 ### Interface de débogage :
-en ligne de code.
+en ligne de commande.
 
 # GESTION DU PROJET
 ### Approche Agile : 
