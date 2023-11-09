@@ -10,11 +10,14 @@ Elle travaille avec les framework React, View, Angular en Javascript et Django e
 Mme Durant souhaite optimiser sa productivité en centralisant la surveillance et la gestion des sites web pour économiser du temps. elle a des difficultés à gérer et déployer tout ses sites web au vu de leur quantité importante.
 
 # VALEUR AJOUTEE
-L'outil permettra à Géraldine de se concentrer davantage sur le développement, élargissant ainsi sa base de clients potentiels.
+L'outil sera sous forme d'une plateforme qui puisse afficher tous les sites web que gère Madame Durant. Cette interface permet de voir rapidement l'état de tous les sites, ce qui améliore le suivi et son efficacité de travail. L'outil permettra de se concentrer davantage sur le développement, élargissant ainsi sa base de clients potentiels.
+
+# OBJECTIF
+L'outil sera sous forme d'une plateforme qui puisse afficher tous les sites web que gère Madame Durant. Cette interface permet de voir rapidement l'état de tous les sites
 
 # PLUSIEURS UTILISATEURS ?
 ### Utilisatrice principale : 
-Géraldine Durant, développeuse freelance
+Géraldine Durant
 ### Autres utilisateurs :
  /
 
