@@ -52,6 +52,8 @@
 
 **ctrl + Q** : Voir la documentation d'une méthode ou d'une classe.
 
+**ctrl + alt + shift + U** : générer diagramme UML.
+
 
 Utiliser les camelCase préfixes pour avoir des suggestions de code, exemple : LF va afficher LogFormatter, ...
 
