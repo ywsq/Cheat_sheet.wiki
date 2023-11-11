@@ -48,6 +48,9 @@
 
 **ctrl + maj + I** : Visualiser la définition ou le contenu du symbole au niveau du curseur sans ouvrir un nouvel onglet.
 
+**ctrl + B** : Accéder à la déclaration. Placer le curseur sur la variable, la méthode, la classe dans le code et appuyer ctrl + B pour aller à la déclaration de celle-ci. Une autre façon d'y arriver est de placer le curseur sur la variable et de maintenir ctrl et ensuite de cliquer.
+
+**ctrl + Q** : Voir la documentation d'une méthode ou d'une classe.
 
 
 Utiliser les camelCase préfixes pour avoir des suggestions de code, exemple : LF va afficher LogFormatter, ...
