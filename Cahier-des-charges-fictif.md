@@ -31,8 +31,6 @@ Examen des factures: possibilité d'examiner une facture spécifique avec un his
 
 Tri des factures: tri des factures en fonction de leur statut (Payée/En attente/À valider/En retard).
 
-Badge des factures: possibilité d'affichage d'un badge indiquant l'état de chaque facture.
-
 Gestion des paiements: définition d'une date de paiement ultérieure à la réception de la facture pour éviter les paiements immédiats.
 
 Sauvegarde des factures: mise en place d'un système de sauvegarde des factures.
@@ -52,8 +50,53 @@ Ossama Amare n'a pas de préférences spécifiques en matière de charte graphiq
 ## Enveloppe Budgétaire
 Un budget de 7000 euros est convenu, correspondant à 80 heures de développement à 87,50 euros/h TTC. Le suivi de l'avancement permettra d'ajuster le périmètre du produit en fonction des besoins.
 
-## Planification
-Le projet s'étend sur 3 mois, avec des itérations de 3 semaines. Des démonstrations régulières seront effectuées pour ajuster les demandes en fonction de l'avancement.
-
 ## Prototype / MVP
 Le minimum viable product consistera en une interface simplifiée où toutes les factures sont centralisées. L'interface permettant de traiter manuellement une liste de factures avec des détails de base tels que le numéro de facture, la date d'émission, le montant.
+
+## Planification
+Le projet s'étend sur 3 mois, avec des retours client toutes les 3 semaines. Des démonstrations régulières seront effectuées pour ajuster les demandes en fonction de l'avancement.
+
+
+### Semaine 1: Définition des bases du projet
+
+Rédaction du cahier des charges.
+
+Définition de l'architecture globale du logiciel.
+
+Récupération de la liste des fournisseurs
+
+
+### Semaine 2-3: Conception du MVP et démo au client
+
+Conception des fonctionnalités du MVP.
+
+Création d'une interface graphique simplifiée.
+
+Présentation d'une démo au client.
+
+
+### Semaine 4-6: Ajustements et conception de la base de données
+
+Ajustements en fonction des retours client.
+
+Création de la base de données sur base des coordonnées des fournisseurs.
+
+Retour avec le client
+
+
+### Semaine 7-9: Conception de l'interface graphique et des fonctionnalités
+
+Conception détaillée de l'interface graphique et des fonctionnalités.
+
+Intégration des fonctionnalités de facturation.
+
+Retour avec le client
+
+
+### Semaine 10-12: Finalisation et livraison
+
+Correction des bugs et des problèmes identifiés.
+
+Préparation de la documentation utilisateur.
+
+Livraison de la version finale au client.
