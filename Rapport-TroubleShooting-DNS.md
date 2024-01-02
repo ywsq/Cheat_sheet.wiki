@@ -1,3 +1,8 @@
+nom: WASIQ
+prénom: YASSA
+classe: 2TL-1
+date: 02/01/2024
+
 # SITUATION 1
 
 ## Symptôme Signalé
