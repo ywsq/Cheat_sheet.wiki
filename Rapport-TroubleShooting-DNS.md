@@ -168,6 +168,14 @@ Output : ping: www.formation.lab: Temporary failure in name resolution
 
 Déduction : Il n'y a pas accès au site intranet
 
+### Vérification de la capture Wireshark
+
+Machine utilisée : Client-1
+
+Capture : ![wiresharkquery](https://github.com/ywsq/Cheat_sheet/assets/147057159/790ec48c-1d80-4d3e-985e-df62e069eb64)
+
+Déduction : Une requête DNS pour le nom de domaine "www.formation.lab.formation.lab" est effectuée, cherchant à obtenir l'adresse IP associée à ce nom. La présence répétée de "formation.lab" dans le nom indique un problème dans la configuration du nom de domaine.
+
 ### Vérification des logs du serveur DNS
 
 Machine utilisée : resolver
