@@ -4,4 +4,4 @@ apt update = update les fichiers sinon il ne pourra pas installer les packages
 
 apt install iputils-ping = installer commande ping
 
-docker commit = save les modifs d'une image dans un container
+docker container commit = save les modifs d'une image dans un container
